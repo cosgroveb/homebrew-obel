@@ -1,28 +1,33 @@
 # Obel Mono
 
-Install Obel Mono and Obel Mono Masked on macOS with Homebrew. Both builds include upright and italic TrueType fonts.
+Install Obel Mono and Obel Mono Masked on macOS with Homebrew.
 
 ## Install
 
-Install the variable build to adjust font weight in apps that support variable fonts.
+Install the static fonts with upright and italic styles at nine weights.
 
 ```sh
 brew install --cask cosgroveb/obel/mono
 ```
 
-## Static build
-
-Install the static build for separate files at each of the nine weights. If you already installed the variable build, uninstall it first.
+If you installed `mono` when it supplied the variable fonts, update the tap and reinstall the cask to switch to static fonts.
 
 ```sh
-brew install --cask cosgroveb/obel/mono-static
+brew update
+brew reinstall --cask cosgroveb/obel/mono
+```
+
+## Variable fonts
+
+Use the variable build to adjust font weight in apps that support variable fonts. If you already installed `mono`, uninstall that cask first.
+
+```sh
+brew install --cask cosgroveb/obel/mono-variable
 ```
 
 ## Uninstall
 
-Use the cask name for the build you installed.
+Use the command for the build you installed.
 
-```sh
-brew uninstall --cask cosgroveb/obel/mono
-brew uninstall --cask cosgroveb/obel/mono-static
-```
+- Static fonts: `brew uninstall --cask cosgroveb/obel/mono`
+- Variable fonts: `brew uninstall --cask cosgroveb/obel/mono-variable`
