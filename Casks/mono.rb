@@ -8,6 +8,7 @@ cask "mono" do
   homepage "https://typographic.systems/obel-mono"
 
   depends_on :macos
+  conflicts_with cask: "mono-static"
 
   font "ObelMono-#{version}/ObelMono/ttf/variable/ObelMono[wght].ttf"
   font "ObelMono-#{version}/ObelMono/ttf/variable/ObelMono-Italic[wght].ttf"
